@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#260d1a">
+    <meta name="description" content="A little birthday surprise made with love for Sahla Nasika.">
+
+    <title>Happy Birthday Sahla Nasika ♡</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- =====================================
+             1. BIRTHDAY CAKE SCREEN
+        ====================================== -->
+
+        <section id="cakeScreen" class="screen active">
+
+            <p class="eyebrow">
+                ✦ A little celebration for someone special ✦
+            </p>
+
+            <h1>
+                Happy Birthday<br>
+                Sahla Nasika 🎂
+            </h1>
+
+            <p class="subtitle">
+                Close your eyes, make a wish,
+                and let your dreams come true.
+            </p>
+
+            <!-- Birthday Cake -->
+            <div class="cake-scene">
+
+                <div class="candles">
+
+                    <span class="candle">
+                        <i class="flame"></i>
+                    </span>
+
+                    <span class="candle">
+                        <i class="flame"></i>
+                    </span>
+
+                    <span class="candle">
+                        <i class="flame"></i>
+                    </span>
+
+                    <span class="candle">
+                        <i class="flame"></i>
+                    </span>
+
+                    <span class="candle">
+                        <i class="flame"></i>
+                    </span>
+
+                </div>
+
+                <div class="cake-top">
+                    21 Years
+                </div>
+
+                <div class="cake-body">
+                    <span>♥ ♥ ♥</span>
+                </div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+            <p id="wishText">
+                Semoga semua harapan baikmu menjadi nyata ✨
+            </p>
+
+            <button type="button" id="blowBtn">
+                🌬️ Tiup Lilin
+            </button>
+
+            <button type="button" id="goToLetterBtn" hidden>
+                💌 Ada Surat Untukmu
+            </button>
+
+        </section>
+
+
+        <!-- =====================================
+             2. ENVELOPE SCREEN
+        ====================================== -->
+
+        <section id="opening" class="screen">
+
+            <p class="eyebrow">
+                ✦ A little surprise for you ✦
+            </p>
+
+            <div
+                id="envelope"
+                class="envelope-wrap"
+                role="button"
+                tabindex="0"
+                aria-label="Buka amplop surat"
+            >
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-preview">
+                        💌
+                    </div>
+
+                    <div class="flap"></div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="seal">
+                        ♥
+                    </div>
+
+                </div>
+
+            </div>
+
+            <h2>
+                A Little Letter for You
+            </h2>
+
+            <p class="subtitle">
+                Ada sesuatu yang ingin aku sampaikan.
+                Buka amplopnya, ya. ♡
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             3. BIRTHDAY LETTER SCREEN
+        ====================================== -->
+
+        <section id="message" class="screen">
+
+            <article class="card letter-card">
+
+                <p class="eyebrow">
+                    ♡ A little message from my heart ♡
+                </p>
+
+                <div class="birthday-icon">
+                    🎂
+                </div>
+
+                <h2>
+                    for you, <span id="name"></span>
+                </h2>
+
+                <!-- Typed Birthday Message -->
+                <p
+                    id="typedText"
+                    class="letter-text"
+                ></p>
+
+                <span
+                    id="cursor"
+                    class="cursor"
+                    aria-hidden="true"
+                >|</span>
+
+                <p class="signature">
+                    ♡ Dari seseorang yang ingin melihatmu
+                    selalu bahagia ♡
+                </p>
+
+                <!-- Letter Controls -->
+                <div class="controls">
+
+                    <button type="button" id="musicBtn">
+                        🎵 Putar Musik
+                    </button>
+
+                    <button
+                        type="button"
+                        id="replayBtn"
+                        class="secondary"
+                    >
+                        ↻ Baca Lagi
+                    </button>
+
+                    <button type="button" id="toPhotoBtn">
+                        📸 Lanjut: Awal Kita Bertemu
+                    </button>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- =====================================
+             4. FIRST MEETING SCREEN
+        ====================================== -->
+
+        <section id="photoScreen" class="screen">
+
+            <p class="eyebrow">
+                ✦ Where our story began ✦
+            </p>
+
+            <h2>
+                It All Started Here ♡
+            </h2>
+
+            <p class="subtitle">
+                Dari obrolan anonim yang singkat,
+                ternyata jadi cerita yang panjang.
+            </p>
+
+            <!-- First Conversation Image -->
+            <figure class="phone">
+
+                <img
+                    src="chat.jpg"
+                    alt="Tangkapan layar obrolan pertama kita di Telegram"
+                    loading="lazy"
+                >
+
+            </figure>
+
+            <p class="caption">
+                Malam itu, jam 23.10.
+                Aku cuma bilang "co", dan kamu membalasnya
+                dengan Voice Note. 💗
+            </p>
+
+            <!-- Photo Navigation -->
+            <div class="controls">
+
+                <button
+                    type="button"
+                    id="photoBackBtn"
+                    class="secondary"
+                >
+                    ← Kembali
+                </button>
+
+                <button type="button" id="toVnBtn">
+                    🎧 Dengarkan 3 Pesan Suara
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             5. VOICE NOTES SCREEN
+        ====================================== -->
+
+        <section id="vnScreen" class="screen">
+
+            <p class="eyebrow">
+                ✦ Just for your ears ✦
+            </p>
+
+            <h2>
+                Little Voice Memories ♡
+            </h2>
+
+            <p class="subtitle">
+                Ada tiga pesan suara yang ingin aku
+                putar kembali. Dengarkan satu per satu, ya.
+            </p>
+
+            <!-- Voice Note List -->
+            <div class="vn-list">
+
+                <!-- Voice Note 1 -->
+                <div
+                    class="vn"
+                    data-src="vn1.mp3"
+                    data-dur="5"
+                >
+
+                    <button
+                        type="button"
+                        class="vn-play"
+                        aria-label="Putar pesan suara pertama"
+                    >
+                        ▶
+                    </button>
+
+                    <div class="vn-body">
+
+                        <span class="vn-title">
+                            Voice Note 01
+                        </span>
+
+                        <div class="vn-bar">
+                            <i></i>
+                        </div>
+
+                    </div>
+
+                    <span class="vn-time">
+                        0:05
+                    </span>
+
+                </div>
+
+
+                <!-- Voice Note 2 -->
+                <div
+                    class="vn"
+                    data-src="vn2.mp3"
+                    data-dur="4"
+                >
+
+                    <button
+                        type="button"
+                        class="vn-play"
+                        aria-label="Putar pesan suara kedua"
+                    >
+                        ▶
+                    </button>
+
+                    <div class="vn-body">
+
+                        <span class="vn-title">
+                            Voice Note 02
+                        </span>
+
+                        <div class="vn-bar">
+                            <i></i>
+                        </div>
+
+                    </div>
+
+                    <span class="vn-time">
+                        0:04
+                    </span>
+
+                </div>
+
+
+                <!-- Voice Note 3 -->
+                <div
+                    class="vn"
+                    data-src="vn3.mp3"
+                    data-dur="3"
+                >
+
+                    <button
+                        type="button"
+                        class="vn-play"
+                        aria-label="Putar pesan suara ketiga"
+                    >
+                        ▶
+                    </button>
+
+                    <div class="vn-body">
+
+                        <span class="vn-title">
+                            Voice Note 03
+                        </span>
+
+                        <div class="vn-bar">
+                            <i></i>
+                        </div>
+
+                    </div>
+
+                    <span class="vn-time">
+                        0:03
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Final Navigation -->
+            <div class="controls">
+
+                <button
+                    type="button"
+                    id="vnBackBtn"
+                    class="secondary"
+                >
+                    ← Kembali
+                </button>
+
+                <button type="button" id="restartBtn">
+                    🎂 Ulang dari Awal
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         BACKGROUND MUSIC
+    ====================================== -->
+
+    <audio id="birthdayMusic" loop preload="none">
+        <source src="aboutyou.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung pemutar audio.
+    </audio>
+
+
+    <!-- =====================================
+         CONFETTI ANIMATION CONTAINER
+    ====================================== -->
+
+    <div
+        id="confetti"
+        aria-hidden="true"
+    ></div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
